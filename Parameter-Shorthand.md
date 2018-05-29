@@ -1,0 +1,1 @@
+Swagger Inline supports shorthand for parameters, so you can condense 10 lines into 1. You can still use the full syntax for more complicated parameters.
